@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: genius-mayer-ada15e54b9-srv
+spec:
+  selector:
+    app: genius-mayer-ada15e54b9
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
